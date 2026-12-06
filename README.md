@@ -16,7 +16,15 @@
 
 ## 安装
 
-在 DSH 插件页通过本地目录安装，或通过插件市场索引安装本包。
+通过 DSH 插件市场安装，或直接指定来源：
+
+```
+# npm（registry.npmjs.org/dsh-web-link）
+dsh plugin --profile <profile> add dsh-web-link
+
+# GitHub 源码（跟随 main 分支）
+dsh plugin --profile <profile> add github:jyz48prsbr-netizen/dsh-web-link
+```
 
 > **仅桌面版可用**：`dsh web` 浏览器形态没有 guest 租约桥，入口会提示「当前环境不支持内嵌浏览器」。
 

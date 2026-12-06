@@ -1,10 +1,22 @@
 {
   "name": "dsh-web-link",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生 chat.deepseek.com 网页版。",
   "type": "module",
   "license": "MIT",
-  "keywords": ["dsh", "dsh-plugin", "deepseek", "browser", "webview"],
+  "author": "口口口口亦大",
+  "homepage": "https://github.com/jyz48prsbr-netizen/dsh-web-link#readme",
+  "bugs": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-web-link/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "deepseek",
+    "browser",
+    "webview"
+  ],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/jyz48prsbr-netizen/dsh-web-link.git"
@@ -22,10 +34,14 @@
     "cordis.patch.yml",
     "locale/*.json",
     "docs",
-    "icon.svg"
+    "icon.svg",
+    "README.md",
+    "CHANGELOG.md"
   ],
   "dsh": {
-    "bundle": { "patch": "./cordis.patch.yml" },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
     "client": {
       "platform": "web",
       "immediately": true,
@@ -35,5 +51,8 @@
         "@deepseek-ai/dsh-client-ui-sidebar-browser"
       ]
     }
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
   }
 }

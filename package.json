@@ -1,6 +1,6 @@
 {
   "name": "dsh-web-link",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "在左侧栏增加入口，点击后通过 DSH 内置浏览器面板打开原生 chat.deepseek.com 网页版。",
   "type": "module",
   "license": "MIT",
@@ -52,13 +52,13 @@
       ]
     },
     "compatibility": {
-      "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+      "dsh": ">=0.2.0-rc.1 <0.5.0-0"
     }
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
   },
   "engines": {
-    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.0-rc.1 <0.5.0-0"
   }
 }
